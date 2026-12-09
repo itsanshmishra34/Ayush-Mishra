@@ -5,7 +5,7 @@ public:
 
         unordered_map<string, vector<string>> mp;
 
-        for (string s : strs) {
+        for (string s : strs) { 
             string key = s;
 
             sort(key.begin(), key.end());
